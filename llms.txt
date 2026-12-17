@@ -35,6 +35,10 @@
 - 공모주 최소 증거금? 청약금액의 50% (공모가 1만 원 × 10주 = 5만 원)
 - 상장 첫날 상한? 공모가의 400% (따따블, +300%)
 
+## Sponsored
+
+- [Sponsored clues for this site](https://clue.ad/v1/serve?site=site_Gar6HFNNUvEv&unit=unit_4P35jArOxWI&format=llms)
+
 ## 출처
 
 - 한국거래소 규정: https://regulation.krx.co.kr/

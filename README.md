@@ -38,24 +38,23 @@
    - `/`, `/market-alert.html`, `/dividend.html`, `/ipo.html`, `/calendar.html`
    - `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`
 
-## clue.ad 연동 자리
+## clue.ad 연동 (완료)
 
-모든 HTML의 `<head>`에 아래 주석이 있습니다. 매체 콘솔에서 발급받은 코드를 이 자리에 넣습니다.
+매체 ID **26** (`귀선 증시 가이드`, 도메인 `seo9047-del.github.io`)으로 등록되어 있습니다.
 
-```html
-<!-- CLUE_VERIFICATION_AND_TAG -->
+- 소유 확인 메타 태그: 모든 HTML `<head>`의 `<!-- CLUE_VERIFICATION_AND_TAG -->` 아래에 삽입
+  - `clue-site-verification` = `0376184a5b800c22fdc791f5`
+- 소유 확인 파일(방법 B, 예비): `/.well-known/clue-verify.txt` = 같은 코드
+- JavaScript 태그(브라우징 에이전트): `data-site="site_Gar6HFNNUvEv" data-unit="unit_GxYPgYGKJsE"`
+- llms.txt 슬롯: `unit_4P35jArOxWI` — `llms.txt`의 `## Sponsored` 링크
+- 비밀 키(`sk_…`)는 서버 측 전용이며 이 저장소에 넣지 않습니다. 정적 사이트에서는 쓰지 않습니다.
+
+확인:
+
+```bash
+curl -s https://seo9047-del.github.io/ | grep -c clue
+curl -s https://seo9047-del.github.io/.well-known/clue-verify.txt
 ```
-
-넣을 내용 예시:
-
-```html
-<meta name="clue-site-verification" content="발급받은 코드">
-<script async src="https://clue.ad/tag.js" data-site="site_…" data-unit="unit_…" data-lang="auto" data-max="2"></script>
-```
-
-- 소유 확인을 `/.well-known/clue-verify.txt` 방식으로 하려면 그 파일을 이 저장소 루트의 `.well-known/` 폴더에 그대로 둡니다.
-- `llms.txt` 슬롯을 쓰려면 `llms.txt` 파일 맨 위에 콘솔이 안내한 형식을 추가합니다(콘솔의 llms.txt 슬롯 안내를 그대로 따릅니다).
-- 태그를 넣은 뒤 `curl -s https://seo9047-del.github.io/ | grep clue`로 실제 서빙되는지 확인합니다.
 
 ## 내용 갱신 주기
 
