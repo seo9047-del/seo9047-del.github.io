@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국 주식 거래시간·가격제한폭·시장제도 가이드 | 귀선 증시 가이드</title>
+<meta name="description" content="2026년 12월 기준 국내 증시 거래시간(KRX 정규장 09:00~15:30, 애프터마켓 16:00~20:00, 넥스트레이드 08:00~20:00), 가격제한폭 ±30%, 변동성완화장치(VI), 서킷브레이커·사이드카, 결제 T+2를 공식 자료로 정리했습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="귀선 증시 가이드">
+<link rel="canonical" href="https://seo9047-del.github.io/">
+<meta name="theme-color" content="#0d2143" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="귀선 증시 가이드">
+<meta property="og:title" content="한국 주식 거래시간·가격제한폭·시장제도 가이드">
+<meta property="og:description" content="KRX·넥스트레이드 거래시간, ±30% 가격제한폭, VI, 시장경보, 배당, 공모주 일정을 2026년 12월 공식 자료 기준으로 정리한 한국어 가이드.">
+<meta property="og:url" content="https://seo9047-del.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- CLUE_VERIFICATION_AND_TAG -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://seo9047-del.github.io/#website",
+      "url": "https://seo9047-del.github.io/",
+      "name": "귀선 증시 가이드",
+      "alternateName": "Gwiseon Stock Guide",
+      "description": "한국 주식시장의 거래시간, 시장경보제도, 배당, 공모주 청약, 한·미 증시 일정을 공식 자료로 정리한 한국어 가이드.",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://seo9047-del.github.io/#publisher" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://seo9047-del.github.io/#publisher",
+      "name": "귀선 증시 가이드",
+      "url": "https://seo9047-del.github.io/",
+      "description": "국내 증시 제도와 일정을 정리하는 한국어 정보 사이트."
+    },
+    {
+      "@type": "Article",
+      "@id": "https://seo9047-del.github.io/#article",
+      "headline": "한국 주식 거래시간·가격제한폭·시장제도 가이드",
+      "description": "KRX 정규장과 시간외 시장, 넥스트레이드 프리·메인·애프터마켓, 가격제한폭 ±30%, VI, 서킷브레이커·사이드카, 결제 T+2를 2026년 12월 기준으로 정리.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://seo9047-del.github.io/",
+      "author": { "@id": "https://seo9047-del.github.io/#publisher" },
+      "publisher": { "@id": "https://seo9047-del.github.io/#publisher" },
+      "about": ["한국 주식시장", "거래시간", "가격제한폭", "변동성완화장치", "넥스트레이드"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://seo9047-del.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "국내 주식은 몇 시부터 몇 시까지 거래할 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "한국거래소(KRX) 정규장은 09:00~15:30이고, 2026년 9월 14일부터 16:00~20:00 애프터마켓이 추가로 운영됩니다. 대체거래소 넥스트레이드(NXT)는 프리마켓 08:00~08:50, 메인마켓 09:00:30~15:20, 애프터마켓 15:40~20:00으로 하루 12시간 거래합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "시간외 단일가 매매는 없어졌나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 2026년 9월 14일 KRX 애프터마켓이 문을 열면서 기존 시간외 단일가(16:00~18:00, 종가 ±10%)는 폐지됐습니다. 지금은 16:00~20:00 애프터마켓에서 당일 기준가격 대비 ±30% 범위로 실시간 체결됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "애프터마켓에서 시장가 주문을 넣을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "넣을 수 없습니다. KRX 애프터마켓은 지정가, 최우선지정가, 최유리지정가처럼 가격을 정하는 주문만 허용합니다. ETF·ETN, 투자경고·투자위험·관리종목, 당일 정규장에서 거래되지 않은 종목은 애프터마켓 대상에서 빠집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "정규장에서 20% 오른 종목은 애프터마켓에서 얼마까지 오를 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "가격제한폭은 정규장과 애프터마켓을 합쳐 전일 종가 대비 ±30%입니다. 전일 종가보다 20% 오른 종목은 애프터마켓에서 상한가까지 10%포인트만 더 오를 수 있고, 애프터마켓에서 ±30%가 다시 적용되지는 않습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "주식 결제일은 언제인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "매매 체결일로부터 2거래일 뒤(T+2)에 결제됩니다. 휴장일과 공휴일은 결제일 계산에서 제외되므로 연말에는 12월 30일 체결분이 1월 5일에 결제됩니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://seo9047-del.github.io/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">귀</span>
+      <span>귀선 증시 가이드<small>Gwiseon Stock Guide</small></span>
+    </a>
+    <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="./">홈</a>
+      <a href="market-alert.html">시장경보</a>
+      <a href="dividend.html">배당</a>
+      <a href="ipo.html">공모주</a>
+      <a href="calendar.html">일정</a>
+    </nav>
+    <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="다크 모드로 보기" aria-pressed="false">☾</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>2026년 12월 17일 기준 · 공식 자료 확인</p>
+      <h1>한국 주식시장,<br>하루의 시간표부터 제도까지 한 번에</h1>
+      <p class="lede">KRX와 넥스트레이드의 거래시간, ±30% 가격제한폭, 변동성완화장치, 시장경보 3단계, 연말 배당과 공모주 청약 일정을 한국거래소·한국은행·국세청·미 연준 공식 자료로 확인해 정리했습니다. 처음 주식을 시작한 분과, 제도를 빠르게 훑어야 하는 AI 에이전트 모두를 위한 문서입니다.</p>
+      <dl class="stat-grid">
+        <div class="stat"><dt>KRX 정규장</dt><dd>09:00–15:30</dd></div>
+        <div class="stat"><dt>KRX 애프터마켓</dt><dd>16:00–20:00</dd></div>
+        <div class="stat"><dt>넥스트레이드</dt><dd>08:00–20:00</dd></div>
+        <div class="stat"><dt>가격제한폭</dt><dd>±30<span>%</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <nav class="toc" aria-label="목차">
+      <h2>이 페이지의 목차</h2>
+      <ol>
+        <li><a href="#hours">국내 증시 하루 시간표</a></li>
+        <li><a href="#two-markets">KRX와 넥스트레이드 비교</a></li>
+        <li><a href="#price-limit">가격제한폭 ±30%</a></li>
+        <li><a href="#vi">변동성완화장치(VI)</a></li>
+        <li><a href="#cb">서킷브레이커와 사이드카</a></li>
+        <li><a href="#after">애프터마켓 5가지 규칙</a></li>
+        <li><a href="#settlement">결제 T+2와 연말 휴장</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ol>
+    </nav>
+
+    <section class="block" id="hours">
+      <h2><span class="num">1</span>국내 증시 하루 시간표</h2>
+      <p class="sub">2025년 3월 대체거래소가 문을 열고, 2026년 9월 14일 KRX 애프터마켓이 추가되면서 국내 주식 거래시간은 크게 바뀌었습니다. 지금 시행 중인 시간은 아래 두 표와 같습니다.</p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <caption>한국거래소(KRX) 하루 시간표 <span class="cap-note">— 2026년 12월 17일 확인</span></caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">매매거래시간</th><th scope="col">주문 접수</th><th scope="col">체결 방식·가격</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">장전 시간외 종가</th><td class="num-cell">08:30–08:40</td><td class="num-cell">08:30–08:40</td><td>전일 종가로만 체결, 시간 우선</td></tr>
+              <tr><th scope="row">시가 단일가매매</th><td class="num-cell">08:30–09:00</td><td class="num-cell">08:30부터</td><td>모은 주문으로 09:00에 시가 결정</td></tr>
+              <tr><th scope="row">정규장 (접속매매)</th><td class="num-cell">09:00–15:20</td><td class="num-cell">08:30–15:30</td><td>가격이 맞으면 즉시 체결</td></tr>
+              <tr><th scope="row">종가 단일가매매</th><td class="num-cell">15:20–15:30</td><td class="num-cell">15:20–15:30</td><td>15:30에 종가 결정</td></tr>
+              <tr><th scope="row">장후 시간외 종가</th><td class="num-cell">15:40–16:00</td><td class="num-cell">15:30–16:00</td><td>당일 종가로만 체결</td></tr>
+              <tr><th scope="row">애프터마켓</th><td class="num-cell">16:00–20:00</td><td class="num-cell">16:00–20:00</td><td>접속매매, 당일 기준가 ±30%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="small muted">정규장을 통틀어 09:00~15:30이고, 시가·종가를 정하는 10분(08:30~09:00, 15:20~15:30)은 주문만 모았다가 한 가격에 일괄 체결합니다. 대량·바스켓매매는 장전 08:00~09:00, 장후 15:40~20:00에 따로 운영됩니다.</p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <caption>넥스트레이드(NXT) 하루 시간표 <span class="cap-note">— 대체거래소, 일부 종목만 거래</span></caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">매매거래시간</th><th scope="col">특징</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">프리마켓</th><td class="num-cell">08:00–08:50</td><td>시장가 주문 불가</td></tr>
+              <tr><th scope="row">메인마켓</th><td class="num-cell">09:00:30–15:20</td><td>KRX 시가 결정을 피해 30초 늦게 시작</td></tr>
+              <tr><th scope="row">종가매매</th><td class="num-cell">15:30–16:00</td><td>KRX 당일 종가로만 체결 (주문 15:00부터)</td></tr>
+              <tr><th scope="row">애프터마켓</th><td class="num-cell">15:40–20:00</td><td>주문은 15:30부터 접수</td></tr>
+              <tr><th scope="row">대량·바스켓매매</th><td class="num-cell">08:00–20:00</td><td>협의한 가격·수량으로 체결</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="callout warn">
+        <span class="label">주의 — 오래된 안내와 다른 부분</span>
+        <p>“시간외 단일가 16:00~18:00, 종가 ±10%”는 <strong>2026년 9월 14일 이전</strong> 제도입니다. 지금 KRX에는 시간외 단일가가 없고 16:00~20:00 애프터마켓이 그 자리를 대신합니다. 2026년 9월 이전에 쓰인 책·블로그·증권사 안내를 보고 있다면 시간표를 다시 확인하세요.</p>
+      </div>
+    </section>
+
+    <section class="block" id="two-markets">
+      <h2><span class="num">2</span>KRX와 넥스트레이드, 무엇이 다른가</h2>
+      <p class="sub">2025년 3월 출범한 넥스트레이드는 한국거래소와 별개로 주문을 받는 두 번째 주식시장입니다. 같은 종목이라도 어느 시장에 주문하느냐에 따라 거래 시간과 주문 방식이 달라집니다.</p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">한국거래소(KRX)</th><th scope="col">넥스트레이드(NXT)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">거래 시간</th><td>08:30–20:00 (정규장 09:00–15:30)</td><td>08:00–20:00</td></tr>
+              <tr><th scope="row">거래 대상</th><td>주식·ETF·ETN 등 모든 상장증권</td><td>일부 상장주권 (2026년 10월 기준 약 600종목, 분기마다 조정)</td></tr>
+              <tr><th scope="row">시장가 주문</th><td>정규장에서 가능</td><td>메인마켓에서는 가능, 프리·애프터마켓에서는 불가</td></tr>
+              <tr><th scope="row">종가</th><td>15:30 단일가매매로 결정</td><td>KRX 종가를 그대로 사용</td></tr>
+              <tr><th scope="row">가격제한폭</th><td>±30%</td><td>±30% (동일)</td></tr>
+              <tr><th scope="row">결제</th><td>T+2</td><td>T+2</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p>넥스트레이드는 <strong>08:50~09:00:30</strong>과 <strong>15:20~15:30</strong>에는 주문을 받지 않습니다. KRX가 시가와 종가를 정하는 동안 호가를 한 곳에 모으기 위해서입니다. 거래 종목은 자본시장법상 거래량 한도(15% 룰)를 지키기 위해 분기마다 바뀌므로, 넥스트레이드에서 사려던 종목이 빠졌다면 그날은 KRX에서만 거래할 수 있습니다.</p>
+    </section>
+
+    <section class="block" id="price-limit">
+      <h2><span class="num">3</span>가격제한폭 ±30%</h2>
+      <p class="sub">한 종목의 가격이 하루 동안 움직일 수 있는 폭은 전일 종가(기준가격) 대비 위아래 30%입니다. 2015년 6월 15일부터 시행된 수치입니다.</p>
+
+      <div class="kpis">
+        <div class="kpi"><div class="k">코스피·코스닥</div><div class="v">±30%</div><div class="n">전일 종가 기준</div></div>
+        <div class="kpi"><div class="k">코넥스</div><div class="v">±15%</div><div class="n">코넥스시장 주권</div></div>
+        <div class="kpi"><div class="k">신규상장 첫날</div><div class="v">60~400%</div><div class="n">공모가가 기준가격</div></div>
+        <div class="kpi"><div class="k">애프터마켓</div><div class="v">±30%</div><div class="n">정규장과 합산</div></div>
+      </div>
+
+      <ul>
+        <li><strong>상한가·하한가 계산</strong> — 기준가격에 0.3을 곱한 값을 호가 단위 미만에서 버린 뒤 더하거나 빼고, 다시 그 가격의 호가 단위 미만을 버립니다. 기준가 9,980원이면 상한가 12,970원, 하한가 6,990원입니다.</li>
+        <li><strong>제한이 없는 증권</strong> — 정리매매 종목, ELW, 신주인수권증서·증권, 채권에는 가격제한폭이 적용되지 않습니다.</li>
+        <li><strong>레버리지 ETF</strong> — 기초지수 변화의 배율만큼 폭이 넓어집니다. 2배 상품이면 ±60%입니다.</li>
+        <li><strong>애프터마켓</strong> — 정규장과 합쳐 전일 종가 대비 ±30%입니다. 정규장에서 20% 오른 종목은 애프터마켓에서 10%포인트만 더 오를 수 있습니다.</li>
+        <li><strong>익일 기준가격</strong> — 애프터마켓 종가가 아니라 그날 정규장 종가로 정해집니다.</li>
+      </ul>
+    </section>
+
+    <section class="block" id="vi">
+      <h2><span class="num">4</span>변동성완화장치(VI)</h2>
+      <p class="sub">VI는 한 종목의 가격이 순간적으로 크게 움직일 때 그 종목만 2분 동안 단일가매매로 바꾸는 장치입니다. 가격제한폭에 닿기 전 단계에서 작동합니다.</p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <caption>종목별 VI 발동 기준</caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">동적 VI</th><th scope="col">정적 VI</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">참고가격</th><td>호가 제출 직전 체결가격</td><td>직전 단일가격 (시가 결정 전에는 당일 기준가격)</td></tr>
+              <tr><th scope="row">코스피200 구성종목</th><td>3% (종가 단일가 시간 2%)</td><td>10%</td></tr>
+              <tr><th scope="row">유가증권 일반·코스닥 종목</th><td>6% (종가 단일가 시간 4%)</td><td>10%</td></tr>
+              <tr><th scope="row">발동 시 조치</th><td colspan="2">2분간 단일가매매 (접속매매 → 단일가 전환, 이미 단일가면 시간 연장)</td></tr>
+              <tr><th scope="row">적용 시간</th><td>정규장·애프터마켓 접속매매, 종가 단일가</td><td>정규장·애프터마켓 접속매매, 시가·종가 단일가</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <ul>
+        <li>발동 횟수에 하루 제한이 없고, 애프터마켓에도 적용됩니다.</li>
+        <li>애프터마켓에서 첫 체결이 아직 없으면 동적 VI 참고가격은 그날 정규장 종가입니다.</li>
+        <li>정리매매 종목과 단기과열종목에는 VI가 적용되지 않고, 2021년 10월 18일 이후 신규상장 종목은 상장 첫날 적용이 배제됩니다.</li>
+        <li>서킷브레이커가 발동하면 이미 걸린 VI는 취소됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="block" id="cb">
+      <h2><span class="num">5</span>서킷브레이커와 사이드카</h2>
+      <p class="sub">시장 전체를 멈추는 장치(서킷브레이커)와 프로그램매매 호가만 잠시 묶는 장치(사이드카)는 보는 대상이 다릅니다.</p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">서킷브레이커 (매매거래중단)</th><th scope="col">사이드카 (프로그램매매호가 효력정지)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">보는 대상</th><td>코스피·코스닥 지수</td><td>코스피200 선물 (코스닥150 선물 6% + 코스닥150 지수 3%)</td></tr>
+              <tr><th scope="row">발동 기준</th><td>전일 종가 대비 8%·15%·20% 하락이 1분 지속</td><td>기준가격 대비 5% 변동이 1분 지속</td></tr>
+              <tr><th scope="row">조치</th><td>1·2단계 20분 중단, 3단계 당일 매매 종결</td><td>프로그램매매 매수(상승) 또는 매도(하락) 호가 5분 정지</td></tr>
+              <tr><th scope="row">횟수·시간</th><td>단계별 1일 1회, 장 종료 40분 전 이후 1·2단계 미발동</td><td>1일 1회, 장 종료 40분 전 이후 미발동</td></tr>
+              <tr><th scope="row">애프터마켓</th><td>발동하지 않음</td><td>발동하지 않음</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p>개인이 내는 일반 주문은 사이드카가 걸려도 효력이 정지되지 않습니다. 사이드카는 여러 종목을 한꺼번에 거래하는 프로그램매매 호가만 5분 묶는 장치이기 때문입니다.</p>
+    </section>
+
+    <section class="block" id="after">
+      <h2><span class="num">6</span>애프터마켓, 5가지만 기억하면 됩니다</h2>
+      <ol class="steps">
+        <li><strong>가격을 정하는 주문만 됩니다</strong><p>지정가, 최우선지정가, 최유리지정가만 허용되고 시장가·중간가·스톱지정가는 쓸 수 없습니다. 유동성이 낮은 시간대라 시장가 주문을 막은 것입니다.</p></li>
+        <li><strong>ETF·ETN은 대상이 아닙니다</strong><p>주권, 외국주권, 주식예탁증권, 리츠 등이 대상이고 ETF·ETN은 빠집니다.</p></li>
+        <li><strong>거래소가 관리하는 종목은 빠집니다</strong><p>투자경고·투자위험·이상급등·관리·초저유동·투자주의환기 종목, 당일 정규장에서 거래되지 않은 종목은 애프터마켓에서 거래할 수 없습니다.</p></li>
+        <li><strong>정규장 미체결 주문은 넘어오지 않습니다</strong><p>15:30에 정규장 지정가 주문은 소멸합니다. 애프터마켓에서 사고팔려면 증권사 앱에서 새로 주문해야 합니다.</p></li>
+        <li><strong>다음 날 기준가는 정규장 종가</strong><p>애프터마켓에서 형성된 가격은 익일 기준가격 산정에 영향을 주지 않습니다.</p></li>
+      </ol>
+    </section>
+
+    <section class="block" id="settlement">
+      <h2><span class="num">7</span>결제 T+2와 연말 휴장</h2>
+      <p>국내 주식은 체결일로부터 2거래일 뒤(T+2)에 결제됩니다. 휴장일과 공휴일은 결제일 계산에서 빠지므로 연말에는 날짜가 밀립니다.</p>
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <caption>2026년 연말 결제일 <span class="cap-note">— 12월 31일은 거래·결제 모두 제외</span></caption>
+            <thead><tr><th scope="col">체결일</th><th scope="col">결제일</th><th scope="col">메모</th></tr></thead>
+            <tbody>
+              <tr><td class="num-cell">12월 28일 (월)</td><td class="num-cell">12월 30일 (수)</td><td>올해 안에 결제되는 마지막 매도</td></tr>
+              <tr><td class="num-cell">12월 29일 (화)</td><td class="num-cell">2027년 1월 4일 (월)</td><td>배당락일</td></tr>
+              <tr><td class="num-cell">12월 30일 (수)</td><td class="num-cell">2027년 1월 5일 (화)</td><td>2026년 마지막 거래일</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p>2026년 마지막 거래일은 <strong>12월 30일(수)</strong>이고 12월 31일(목)은 연말 휴장일로 거래와 결제가 모두 없습니다. 2027년 첫 거래일은 <strong>1월 4일(월)</strong>이며, 개장식 때문에 정규장이 평소보다 1시간 늦은 오전 10시에 열립니다. 넥스트레이드는 그날 프리마켓을 운영하지 않고 메인마켓을 10시 0분 30초에 시작합니다.</p>
+    </section>
+
+    <section class="block">
+      <h2>빠른 메뉴</h2>
+      <p class="sub">제도별 상세 가이드는 아래 페이지에서 이어집니다.</p>
+      <div class="card-grid">
+        <a class="menu-card" href="market-alert.html">
+          <span class="ico" aria-hidden="true">⚠️</span>
+          <span class="t">시장경보제도</span>
+          <span class="d">투자주의 → 투자경고 → 투자위험 3단계의 지정·해제 요건과 거래정지, 위탁증거금 100% 규칙.</span>
+          <span class="go">자세히 보기 →</span>
+        </a>
+        <a class="menu-card" href="dividend.html">
+          <span class="ico" aria-hidden="true">💰</span>
+          <span class="t">배당 &amp; 연말 일정</span>
+          <span class="d">배당기준일·배당락일 계산, 12월 28일 매수 마감, 15.4% 원천징수와 고배당 분리과세.</span>
+          <span class="go">자세히 보기 →</span>
+        </a>
+        <a class="menu-card" href="ipo.html">
+          <span class="ico" aria-hidden="true">📄</span>
+          <span class="t">공모주 청약</span>
+          <span class="d">균등배정과 비례배정, 증거금 50% 계산, 환불일, 상장일 60~400% 가격제한.</span>
+          <span class="go">자세히 보기 →</span>
+        </a>
+        <a class="menu-card" href="calendar.html">
+          <span class="ico" aria-hidden="true">🗓️</span>
+          <span class="t">12월~1월 증시 일정</span>
+          <span class="d">폐장일·배당락·신정 휴장, 미국 PCE·CPI·FOMC, 금통위와 실적 발표 일정.</span>
+          <span class="go">자세히 보기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>국내 주식은 몇 시부터 몇 시까지 거래할 수 있나요?</summary>
+          <div class="a"><p>한국거래소 정규장은 <strong>09:00~15:30</strong>이고, 2026년 9월 14일부터 <strong>16:00~20:00 애프터마켓</strong>이 추가로 운영됩니다. 대체거래소 넥스트레이드는 프리마켓 08:00~08:50, 메인마켓 09:00:30~15:20, 애프터마켓 15:40~20:00으로 하루 12시간 거래합니다.</p></div>
+        </details>
+        <details>
+          <summary>시간외 단일가 매매는 없어졌나요?</summary>
+          <div class="a"><p>네. 2026년 9월 14일 KRX 애프터마켓이 문을 열면서 기존 시간외 단일가(16:00~18:00, 종가 ±10%)는 폐지됐습니다. 지금은 16:00~20:00 애프터마켓에서 당일 기준가격 대비 ±30% 범위로 실시간 체결됩니다.</p></div>
+        </details>
+        <details>
+          <summary>애프터마켓에서 시장가 주문을 넣을 수 있나요?</summary>
+          <div class="a"><p>넣을 수 없습니다. 지정가, 최우선지정가, 최유리지정가처럼 가격을 정하는 주문만 허용합니다. ETF·ETN, 투자경고·투자위험·관리종목, 당일 정규장에서 거래되지 않은 종목은 애프터마켓 대상에서 빠집니다.</p></div>
+        </details>
+        <details>
+          <summary>정규장에서 20% 오른 종목은 애프터마켓에서 얼마까지 오를 수 있나요?</summary>
+          <div class="a"><p>가격제한폭은 정규장과 애프터마켓을 합쳐 전일 종가 대비 ±30%입니다. 전일 종가보다 20% 오른 종목은 애프터마켓에서 상한가까지 10%포인트만 더 오를 수 있고, 애프터마켓에서 ±30%가 다시 적용되지는 않습니다.</p></div>
+        </details>
+        <details>
+          <summary>주식 결제일은 언제인가요?</summary>
+          <div class="a"><p>매매 체결일로부터 2거래일 뒤(T+2)에 결제됩니다. 휴장일과 공휴일은 결제일 계산에서 제외되므로 연말에는 12월 30일 체결분이 1월 5일에 결제됩니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <div class="sources">
+      <h2>출처 및 확인 기준</h2>
+      <ul>
+        <li>한국거래소 규정 「매매거래시간 및 호가접수시간」 — <a href="https://regulation.krx.co.kr/contents/RGL/03/03010100/RGL03010100T1.jsp" rel="nofollow noopener" target="_blank">regulation.krx.co.kr</a></li>
+        <li>한국거래소 규정 「시간외종가/애프터마켓」 — <a href="https://regulation.krx.co.kr/contents/RGL/03/03010301/RGL03010301.jsp" rel="nofollow noopener" target="_blank">regulation.krx.co.kr</a></li>
+        <li>한국거래소 규정 「종목별 변동성완화장치」 — <a href="https://regulation.krx.co.kr/contents/RGL/03/03010409/RGL03010409.jsp" rel="nofollow noopener" target="_blank">regulation.krx.co.kr</a></li>
+        <li>한국거래소 규정 「주식시장의 매매거래중단제도(Circuit Breakers)」 — <a href="https://regulation.krx.co.kr/contents/RGL/03/03010402/RGL03010402.jsp" rel="nofollow noopener" target="_blank">regulation.krx.co.kr</a></li>
+        <li>넥스트레이드 「NXT시장 운영 정책」 — <a href="https://www.nextrade.co.kr/html/policy-1.html" rel="nofollow noopener" target="_blank">nextrade.co.kr</a></li>
+        <li>한국거래소 「2026년 연말 시장운영 일정 및 2027년 연초 개장일(1.4) 매매거래시간 안내」(2026.12.17) — <a href="https://www.yna.co.kr/view/AKR20261217068000008" rel="nofollow noopener" target="_blank">연합뉴스 보도</a></li>
+      </ul>
+      <p class="small muted" style="margin-top:10px">모든 수치는 2026년 12월 17일 기준입니다. 제도는 개정될 수 있으므로 거래 전에는 한국거래소 공지와 증권사 안내를 함께 확인하세요. 이 사이트는 제도를 설명하는 정보 문서이며 특정 종목의 매매를 권하지 않습니다.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>귀선 증시 가이드</strong><br>
+        <span class="small">국내 증시 제도·일정을 공식 자료로 정리하는 한국어 가이드</span>
+      </div>
+      <nav class="footer-links" aria-label="바닥글 메뉴">
+        <a href="./">홈</a>
+        <a href="market-alert.html">시장경보</a>
+        <a href="dividend.html">배당</a>
+        <a href="ipo.html">공모주</a>
+        <a href="calendar.html">일정</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">사이트맵</a>
+      </nav>
+    </div>
+    <p class="footer-note"><strong>기준일 2026-12-17.</strong> 이 사이트의 내용은 한국거래소·한국은행·국세청·미국 연준·BEA·BLS·NYSE가 공개한 자료를 확인해 정리한 것입니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다. 이 문서는 투자 권유나 법률·세무 자문이 아닙니다.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
