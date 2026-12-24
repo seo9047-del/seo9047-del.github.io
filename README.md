@@ -1,8 +1,8 @@
 # 귀선 증시 가이드 (Gwiseon Stock Guide)
 
-한국 주식시장의 거래시간, 시장경보제도, 배당, 공모주 청약, 한·미 증시 일정을 공식 자료로 확인해 정리한 **정적 웹사이트**입니다. 서버 코드 없이 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, AI 에이전트가 읽기 좋도록 `llms.txt`·`llms-full.txt`·`robots.txt`·`sitemap.xml`·JSON-LD를 함께 제공합니다.
+한국 주식시장의 거래시간, 시장경보제도, 배당, 공모주 청약, 한·미 증시 일정, 2027년 1월 연말정산·세제 일정을 공식 자료로 확인해 정리한 **정적 웹사이트**입니다. 서버 코드 없이 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, AI 에이전트가 읽기 좋도록 `llms.txt`·`llms-full.txt`·`robots.txt`·`sitemap.xml`·JSON-LD를 함께 제공합니다.
 
-- 기준일: **2026-12-17**
+- 기준일: **2026-12-24**
 - 공개 주소: <https://seo9047-del.github.io/>
 - 언어: 한국어 (ko-KR)
 - 개인정보: 사이트 코드·문서 어디에도 실명·전화번호·이메일·계정 정보를 넣지 않습니다. 브랜드 표기는 `귀선 증시 가이드`만 사용합니다.
@@ -15,7 +15,7 @@
 ├── market-alert.html   시장경보제도 — 투자주의·투자경고·투자위험
 ├── dividend.html       배당 & 연말 일정 — 기준일·배당락·세금
 ├── ipo.html            공모주 청약 — 균등·비례배정, 증거금, 따따블
-├── calendar.html       2026년 12월~2027년 1월 한·미 증시 일정
+├── calendar.html       2026년 12월~2027년 1월 한·미 증시 일정 + 2027년 1월 연말정산·세제·공모주·휴장일
 ├── 404.html            없는 주소 안내
 ├── assets/
 │   ├── style.css       공통 스타일 (라이트/다크 모드)
@@ -63,7 +63,7 @@ curl -s https://seo9047-del.github.io/.well-known/clue-verify.txt
 | index, market-alert | 거래시간·가격제한폭·VI·경보 요건 | 한국거래소 규정 <https://regulation.krx.co.kr/> |
 | dividend | 배당기준일·배당락일·세율 | 한국거래소 연말 공지, 국세청 |
 | ipo | 증거금률·균형배정·상장일 규정 | 금융투자협회 규정, DART 증권신고서 |
-| calendar | 휴장일·FOMC·금통위·지표 발표일 | 한국거래소, 한국은행, 연준, BEA, BLS, NYSE |
+| calendar | 휴장일·FOMC·금통위·지표 발표일·연말정산·공모주·2027년 휴장일 | 한국거래소, 한국은행, 연준, BEA, BLS, NYSE, 국세청, DART |
 
 수치를 고칠 때는 `llms.txt`·`llms-full.txt`와 JSON-LD의 `dateModified`도 함께 갱신합니다.
 
